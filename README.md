@@ -1,5 +1,12 @@
 # Thai dates and Thai ID validation for Laravel for Rust
 
+[![Latest Version on crates.io](https://img.shields.io/crates/v/thaidate-laravel-rust.svg?style=flat-square)](https://crates.io/crates/thaidate-laravel-rust)
+[![Tests](https://img.shields.io/github/actions/workflow/status/phattarachai/thaidate-rust/ci.yml?branch=main&label=tests&style=flat-square)](https://github.com/phattarachai/thaidate-rust/actions/workflows/ci.yml?query=branch%3Amain)
+[![docs.rs](https://img.shields.io/docsrs/thaidate-laravel-rust?style=flat-square&logo=docs.rs)](https://docs.rs/thaidate-laravel-rust)
+[![Rust Version](https://img.shields.io/crates/msrv/thaidate-laravel-rust?style=flat-square&label=rust&logo=rust&logoColor=white)](https://crates.io/crates/thaidate-laravel-rust)
+![Laravel for Rust Version](https://img.shields.io/badge/laravel--rust-0.2%2B-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+[![Total Downloads](https://img.shields.io/crates/d/thaidate-laravel-rust.svg?style=flat-square)](https://crates.io/crates/thaidate-laravel-rust)
+
 Thai dates and Thai ID numbers for [Laravel for Rust](https://laravel.com/rust): format Jiff dates with
 Thai day and month names and Buddhist-era years (พ.ศ.), read Thai input such as `25/02/2564` or
 `25 ก.พ. 2564` back into a date, work out the Thai government fiscal year, and validate Thai
