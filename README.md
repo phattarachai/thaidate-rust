@@ -9,8 +9,6 @@ It ports two PHP packages, [phattarachai/thaidate](https://github.com/phattarach
 [phattarachai/thai-id-card-validation](https://github.com/phattarachai/thai-id-card-validation), and
 brings their test cases along.
 
-Registry publication is disabled while this package is under development.
-
 - [Installation](#installation)
 - [Formatting dates](#formatting-dates)
 - [Thai digits and the Gregorian year](#thai-digits-and-the-gregorian-year)
@@ -22,12 +20,10 @@ Registry publication is disabled while this package is under development.
 
 ## Installation
 
-Requires Rust 1.99+ and `laravel-rust` 0.2 or later. Until the crate is on crates.io, use a path or
-Git dependency:
+Requires Rust 1.99+ and `laravel-rust` 0.2 or later.
 
-```toml
-[dependencies]
-thaidate-laravel-rust = { path = "../thaidate-rust" }
+```sh
+cargo add thaidate-laravel-rust
 ```
 
 The library is imported as `thaidate`. Register the provider to get the view filters; the date

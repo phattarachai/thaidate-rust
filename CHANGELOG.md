@@ -2,7 +2,7 @@
 
 All notable changes to `thaidate-laravel-rust` are documented in this file.
 
-## Unreleased
+## 0.1.0 - 2026-12-04
 
 - Thai date formatting for Jiff types with strftime directives, Buddhist-era years and Thai digits.
 - Parsing Thai dates, with Thai month and day names and Thai digits.

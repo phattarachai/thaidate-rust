@@ -11,7 +11,6 @@ documentation = "https://github.com/phattarachai/thaidate-rust/tree/main/docs"
 readme = "README.md"
 keywords = ["laravel", "thai", "buddhist-era", "thaidate", "validation"]
 categories = ["date-and-time", "localization", "web-programming"]
-publish = false
 include = ["/src/", "/tests/", "/build.rs", "/docs/", "/README.md", "/LICENSE.md", "/CHANGELOG.md", "/Cargo.lock"]
 
 [lib]

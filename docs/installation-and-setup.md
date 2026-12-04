@@ -3,12 +3,10 @@ title: Installation and setup
 weight: 2
 ---
 
-Requires Rust 1.99+ and `laravel-rust` 0.2 or later. Until the crate is published, depend on it by
-path or Git:
+Requires Rust 1.99+ and `laravel-rust` 0.2 or later.
 
-```toml
-[dependencies]
-thaidate-laravel-rust = { path = "../thaidate-rust" }
+```sh
+cargo add thaidate-laravel-rust
 ```
 
 Register the provider for the view filters and the `THAIDATE_TIMEZONE` setting:
