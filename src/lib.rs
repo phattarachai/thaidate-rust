@@ -2,7 +2,6 @@
 
 mod error;
 mod format;
-mod id_card;
 mod names;
 mod parse;
 mod thai_date;
@@ -15,7 +14,6 @@ use spatie_package_tools::Package;
 
 pub use crate::error::Error;
 pub use crate::format::{Options, format};
-pub use crate::id_card::{ThaiId, is_valid_thai_id, normalize_thai_id};
 pub use crate::names::{
     LONG_DAYS, LONG_MONTHS, SHORT_DAYS, SHORT_MONTHS, THAI_DIGITS, from_thai_digits, to_thai_digits,
 };
@@ -47,7 +45,7 @@ impl Config {
 /// Registers the package with the application: its [`Config`] section and, with the default
 /// `minijinja` feature, the `thaidate` and `thai_fiscal_year` view filters.
 ///
-/// The [`ThaiId`](struct@ThaiId) rule and the [`ThaiDate`] methods work without the provider.
+/// The [`ThaiDate`] methods, [`format()`] and the parse functions work without the provider.
 pub fn service_provider() -> Package {
     Package::new("thaidate")
         .config(|config, env| {

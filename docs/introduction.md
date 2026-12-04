@@ -3,15 +3,14 @@ title: Introduction
 weight: 1
 ---
 
-This package brings two PHP packages to Laravel for Rust:
+This package brings [phattarachai/thaidate](https://github.com/phattarachai/thaidate) to Laravel
+for Rust: Thai day and month names, Buddhist-era years, Thai digits, the Thai government fiscal
+year, and reading Thai input back into a date.
 
-- [phattarachai/thaidate](https://github.com/phattarachai/thaidate): Thai day and month names,
-  Buddhist-era years, Thai digits, the Thai government fiscal year, and reading Thai input back
-  into a date.
-- [phattarachai/thai-id-card-validation](https://github.com/phattarachai/thai-id-card-validation):
-  the check-digit rule for Thai national ID and tax ID numbers.
+For Thai national ID and tax ID validation, see
+[thai-id-card-validation-laravel-rust](https://crates.io/crates/thai-id-card-validation-laravel-rust).
 
-Laravel for Rust 0.2 has no localization yet: validation messages are English, and its `date`
+Laravel for Rust 0.2 has no localization yet: its `date`
 filter and `Dates::format()` print English month names with Gregorian years. This package fills
 those gaps for Thai applications without waiting for the framework.
 
@@ -21,4 +20,3 @@ Differences from the PHP packages:
   letters (`j F Y`).
 - Parsing needs a year, a month and a day; missing fields don't take today's date.
 - A day name in parsed input has to match the date.
-- The ID rule accepts dashes and spaces between the digits.

@@ -2,6 +2,12 @@
 
 All notable changes to `thaidate-laravel-rust` are documented in this file.
 
+## 0.2.0 - 2026-12-04
+
+- The `ThaiId` rule, `is_valid_thai_id()` and `normalize_thai_id()` moved to their own crate,
+  [thai-id-card-validation-laravel-rust](https://crates.io/crates/thai-id-card-validation-laravel-rust).
+  0.1.0 has been yanked.
+
 ## 0.1.0 - 2026-12-04
 
 - Thai date formatting for Jiff types with strftime directives, Buddhist-era years and Thai digits.

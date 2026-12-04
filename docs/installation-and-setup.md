@@ -28,4 +28,4 @@ Features:
 - `minijinja` (default): the `thaidate` and `thai_fiscal_year` view filters. It turns on the
   framework's own `minijinja` feature.
 
-`ThaiDate`, `format()`, the parse functions and the `ThaiId` rule don't need the provider.
+`ThaiDate`, `format()` and the parse functions don't need the provider.

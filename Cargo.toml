@@ -1,15 +1,15 @@
 [package]
 name = "thaidate-laravel-rust"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 authors = ["Phattarachai Chaimongkol"]
-description = "Thai dates and Thai ID validation for Laravel for Rust: Buddhist-era years, Thai month and day names, the Thai fiscal year, and a Thai ID / tax ID rule"
+description = "Thai dates for Laravel for Rust: Buddhist-era years, Thai month and day names, Thai digits, reading Thai input, and the Thai fiscal year"
 license = "MIT"
 repository = "https://github.com/phattarachai/thaidate-rust"
 documentation = "https://github.com/phattarachai/thaidate-rust/tree/main/docs"
 readme = "README.md"
-keywords = ["laravel", "thai", "buddhist-era", "thaidate", "validation"]
+keywords = ["laravel", "thai", "buddhist-era", "thaidate", "fiscal-year"]
 categories = ["date-and-time", "localization", "web-programming"]
 include = ["/src/", "/tests/", "/build.rs", "/docs/", "/README.md", "/LICENSE.md", "/CHANGELOG.md", "/Cargo.lock"]
 
@@ -27,8 +27,6 @@ spatie-laravel-package-tools = ">=0.1.5, <1.0"
 regex = "1"
 
 [dev-dependencies]
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
 tempfile = "3"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 
