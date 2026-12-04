@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to `thaidate-laravel-rust` are documented in this file.
+
+## Unreleased
+
+- Thai date formatting for Jiff types with strftime directives, Buddhist-era years and Thai digits.
+- Parsing Thai dates, with Thai month and day names and Thai digits.
+- The Thai government fiscal year and its start and end.
+- The `ThaiId` validation rule for Thai national ID and tax ID numbers, with a Thai default message.
+- The `thaidate` and `thai_fiscal_year` MiniJinja filters.
